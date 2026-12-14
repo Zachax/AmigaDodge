@@ -1,0 +1,7 @@
+# Excluding directories for compiled files and executables.
+obj/
+out/
+
+# Excluding VS Code Amiga extension support files.
+support/
+.vscode/
